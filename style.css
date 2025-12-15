@@ -1,0 +1,65 @@
+body {
+    font-family: arial sans-serif;
+        background-color: black;
+        color: cornsilk;
+
+}
+
+h1{
+    color: aqua;
+}
+
+/*Attribute Selector */
+a{
+    color: gray;
+    text-decoration: none;
+}
+
+a:hover {
+    color:red;
+
+}
+/*child Selector */
+
+ul>li {
+    font-weight: bold;
+}
+
+
+/*sibling Selector */
+h1+p {
+    background-color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/*Hover /*pseudo-class */ 
+ul li:hover {
+    color: aqua;
+}
+
+/*:nth-child(n) psedudo-class*/
+ul li:nth-child(1) {
+    background-color:green ;
+}
+
+
+/*::before pdeudo-eliment */
+ul li::before {
+    content: 🚀;
+}
+
+/*::after pdeudo-eliment */
+a::after {
+    content: 🌊;
+}
+
+/*::first-letter pdeudo-eliment */
+p::first-letter {
+    font-size: 200%;
+    color: orangered;
+}
+
+
+
+    
